@@ -1,7 +1,7 @@
 {
   "name": "Universal",
   "short_name": "Universal",
-  "description": "Directorio independiente de negocios y promociones",
+  "description": "Directorio de promociones y negocios de Universal.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
