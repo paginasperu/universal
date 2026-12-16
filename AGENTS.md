@@ -1,4 +1,3 @@
 # AGENTS
 
-Antes de trabajar, leer el README global de https://github.com/paginasperu/docs y los archivos universal/README.md y universal/changelog.md de ese repositorio privado.
-La documentación interna vive exclusivamente en docs. No publicar ni hacer push sin indicación del propietario.
+Leer README.md, universal/README.md, universal/changelog.md y directorio/guia-nuevas-demos.md en el repo privado paginasperu/docs. Pruebas locales y en producción obligatorias. Publicar solo con autorización del propietario.
